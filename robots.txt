@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hawro1009.github.io/site-cn-mahjong-com/sitemap.xml
